@@ -6764,6 +6764,8 @@ self: super: with self; {
 
   furo = callPackage ../development/python-modules/furo { };
 
+  fury = callPackage ../development/python-modules/fury { };
+
   fusepy = callPackage ../development/python-modules/fusepy { };
 
   future = callPackage ../development/python-modules/future { };
